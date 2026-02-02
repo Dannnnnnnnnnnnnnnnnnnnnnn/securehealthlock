@@ -1,0 +1,7683 @@
+[
+  {
+    "device": "heart_rate",
+    "heartRate": 73,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.5"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 78,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 76,
+    "spO2": 105
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 60,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.0"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 79,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.2"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 69,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 72,
+    "spO2": 95
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 67,
+    "spO2": 96
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.8"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 65,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 77,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 70,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.6"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.0"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 73,
+    "spO2": 96
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 70,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.3"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 69,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 77,
+    "spO2": 103
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 77,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.0"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 68,
+    "spO2": 104
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.6"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 78,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 76,
+    "spO2": 99
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.8"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 76,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 63,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.2"
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 62,
+    "spO2": 105
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 75,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 78,
+    "spO2": 97
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 77,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.0"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 61,
+    "spO2": 99
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.6"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 70,
+    "spO2": 98
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 79,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.0"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 73,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 71,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 68,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 74,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 80,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 73,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 65,
+    "spO2": 99
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.0"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 79,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 73,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.0"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 72,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 68,
+    "spO2": 99
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 79,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 69,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 74,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 60,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 60,
+    "spO2": 96
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.0"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 77,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 75,
+    "spO2": 99
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 74,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 64,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.0"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 62,
+    "spO2": 99
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.7"
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.0"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 67,
+    "spO2": 104
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 64,
+    "spO2": 97
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.8"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 67,
+    "spO2": 100
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 68,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 73,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 66,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.2"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 75,
+    "spO2": 105
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 76,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 75,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 78,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 79,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 60,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 70,
+    "spO2": 104
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.8"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 68,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 70,
+    "spO2": 103
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 60,
+    "spO2": 97
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.6"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 66,
+    "spO2": 96
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 71,
+    "spO2": 96
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.0"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 61,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.8"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 70,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.7"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 67,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 68,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 72,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.7"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 66,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 67,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.0"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 80,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 68,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 74,
+    "spO2": 100
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 72,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.8"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 60,
+    "spO2": 96
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.6"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 79,
+    "spO2": 96
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.0"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 62,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 80,
+    "spO2": 96
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 70,
+    "spO2": 97
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.7"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 80,
+    "spO2": 96
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.8"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 65,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 65,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.4"
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 61,
+    "spO2": 105
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 67,
+    "spO2": 97
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.2"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 77,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 65,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 78,
+    "spO2": 103
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 78,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.4"
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 76,
+    "spO2": 103
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 70,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 67,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 72,
+    "spO2": 104
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.0"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 68,
+    "spO2": 104
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 65,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.6"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 76,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 77,
+    "spO2": 104
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.6"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 73,
+    "spO2": 96
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.3"
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 66,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 78,
+    "spO2": 100
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 72,
+    "spO2": 97
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.8"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 76,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.6"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 67,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 61,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.2"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.6"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 66,
+    "spO2": 102
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 61,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 78,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.0"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 63,
+    "spO2": 96
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.3"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 77,
+    "spO2": 98
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 64,
+    "spO2": 104
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.8"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 69,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 75,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 73,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.1"
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.0"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 76,
+    "spO2": 99
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 71,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 61,
+    "spO2": 97
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 79,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 66,
+    "spO2": 104
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 63,
+    "spO2": 97
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 76,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.5"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.7"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 70,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 72,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.0"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 73,
+    "spO2": 103
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 76,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 64,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 69,
+    "spO2": 99
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 78,
+    "spO2": 97
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.7"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 62,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.6"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 65,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.6"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 71,
+    "spO2": 97
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 68,
+    "spO2": 97
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.7"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 64,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 65,
+    "spO2": 104
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 68,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 70,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 72,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 65,
+    "spO2": 99
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 69,
+    "spO2": 96
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.6"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 78,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 62,
+    "spO2": 104
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.0"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 68,
+    "spO2": 100
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 66,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 60,
+    "spO2": 104
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 62,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 78,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 61,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 65,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.2"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.6"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 66,
+    "spO2": 95
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 71,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 76,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.2"
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 66,
+    "spO2": 99
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 70,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 73,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.1"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.6"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 77,
+    "spO2": 95
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 72,
+    "spO2": 96
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.0"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 78,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 80,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 67,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 73,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.0"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 70,
+    "spO2": 104
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 74,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.8"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 72,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 79,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 74,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.6"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 75,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 64,
+    "spO2": 99
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 71,
+    "spO2": 104
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 80,
+    "spO2": 104
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 72,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.0"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 75,
+    "spO2": 97
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 67,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 73,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 78,
+    "spO2": 104
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 63,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 78,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.8"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 69,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 68,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 68,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.5"
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.0"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 71,
+    "spO2": 97
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 75,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 63,
+    "spO2": 97
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 73,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.3"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 61,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.8"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 70,
+    "spO2": 102
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 60,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 71,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 65,
+    "spO2": 99
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 67,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 65,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.7"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 71,
+    "spO2": 99
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 61,
+    "spO2": 104
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.6"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 72,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 67,
+    "spO2": 96
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 62,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.7"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 72,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.2"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.6"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 67,
+    "spO2": 101
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 75,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.1"
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 74,
+    "spO2": 99
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 62,
+    "spO2": 100
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 77,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 80,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 73,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.7"
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 60,
+    "spO2": 100
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 68,
+    "spO2": 96
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 72,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.8"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 62,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 69,
+    "spO2": 99
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 61,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.1"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.6"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 79,
+    "spO2": 100
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 65,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 73,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.6"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 70,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 75,
+    "spO2": 104
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 61,
+    "spO2": 104
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.7"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 76,
+    "spO2": 99
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 78,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.8"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 71,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.4"
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 74,
+    "spO2": 102
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 60,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 71,
+    "spO2": 97
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 73,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.1"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.7"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 75,
+    "spO2": 98
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 70,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 61,
+    "spO2": 104
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.7"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 65,
+    "spO2": 97
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 63,
+    "spO2": 104
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.5"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 72,
+    "spO2": 101
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 74,
+    "spO2": 97
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 79,
+    "spO2": 97
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 77,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 69,
+    "spO2": 104
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.7"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 67,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.3"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 67,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 68,
+    "spO2": 99
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 61,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.7"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 67,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 79,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 71,
+    "spO2": 104
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 61,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 77,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.0"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 60,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 66,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.6"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 60,
+    "spO2": 98
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 64,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.0"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 64,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.7"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 66,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 79,
+    "spO2": 96
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 65,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.7"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 76,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 72,
+    "spO2": 99
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.6"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 73,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.0"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 65,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.0"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 76,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.0"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 77,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.0"
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 74,
+    "spO2": 102
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 75,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 80,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 80,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.6"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 69,
+    "spO2": 99
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 70,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.8"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 72,
+    "spO2": 104
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 73,
+    "spO2": 97
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.1"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 80,
+    "spO2": 102
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 80,
+    "spO2": 96
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 78,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.1"
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 75,
+    "spO2": 105
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 61,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.7"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 75,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 75,
+    "spO2": 96
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 77,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 79,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 69,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 67,
+    "spO2": 96
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.0"
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 69,
+    "spO2": 104
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 70,
+    "spO2": 104
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 67,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 67,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 71,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 71,
+    "spO2": 104
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 66,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.7"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 79,
+    "spO2": 100
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 62,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 67,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.0"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 80,
+    "spO2": 97
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.8"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 72,
+    "spO2": 97
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 78,
+    "spO2": 96
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.1"
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 66,
+    "spO2": 103
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 72,
+    "spO2": 96
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 65,
+    "spO2": 104
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 79,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 63,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.7"
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 70,
+    "spO2": 100
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 61,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.3"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 60,
+    "spO2": 96
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 61,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.0"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 80,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 65,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 76,
+    "spO2": 97
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.7"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 64,
+    "spO2": 96
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 73,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 75,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.6"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 68,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 69,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 67,
+    "spO2": 99
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 63,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 70,
+    "spO2": 104
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 62,
+    "spO2": 104
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 78,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 65,
+    "spO2": 99
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 64,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.7"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 66,
+    "spO2": 96
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.2"
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 71,
+    "spO2": 101
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 75,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 69,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.7"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 76,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 68,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.2"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.6"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 60,
+    "spO2": 102
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 65,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 77,
+    "spO2": 105
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 69,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 64,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 61,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 78,
+    "spO2": 104
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 70,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 76,
+    "spO2": 104
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 64,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 67,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.2"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 77,
+    "spO2": 105
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 62,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 74,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 73,
+    "spO2": 96
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 64,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 79,
+    "spO2": 96
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 68,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 69,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 66,
+    "spO2": 97
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 60,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 69,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 62,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.7"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 71,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 62,
+    "spO2": 96
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.0"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 68,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 62,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 75,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 68,
+    "spO2": 99
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.6"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 77,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.6"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 61,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.1"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 78,
+    "spO2": 98
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 69,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 75,
+    "spO2": 99
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.6"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 61,
+    "spO2": 96
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 73,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 66,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.0"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 60,
+    "spO2": 97
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 63,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 74,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.6"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 63,
+    "spO2": 97
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 74,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.1"
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 74,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 71,
+    "spO2": 101
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 71,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.7"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 60,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.0"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 60,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.8"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 74,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.0"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 77,
+    "spO2": 97
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 67,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.7"
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 71,
+    "spO2": 100
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 76,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.0"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 68,
+    "spO2": 104
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 77,
+    "spO2": 96
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 77,
+    "spO2": 104
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 63,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 67,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 69,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.8"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 66,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 62,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.0"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 62,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.6"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 61,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.6"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 80,
+    "spO2": 99
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 66,
+    "spO2": 99
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 65,
+    "spO2": 99
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.0"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 79,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.6"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 70,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.3"
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 61,
+    "spO2": 97
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 72,
+    "spO2": 96
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 80,
+    "spO2": 104
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.3"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 70,
+    "spO2": 100
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 68,
+    "spO2": 99
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.8"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 69,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 79,
+    "spO2": 104
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.5"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.8"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 70,
+    "spO2": 95
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 76,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 75,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 67,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 64,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.1"
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 61,
+    "spO2": 95
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 75,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.2"
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 75,
+    "spO2": 101
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 61,
+    "spO2": 96
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.7"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 69,
+    "spO2": 97
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 61,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 70,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.8"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 65,
+    "spO2": 97
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.8"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 69,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.7"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 69,
+    "spO2": 100
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 64,
+    "spO2": 99
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 68,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 67,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.7"
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 79,
+    "spO2": 102
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 65,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 60,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.8"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 60,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 72,
+    "spO2": 96
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 72,
+    "spO2": 97
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.0"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 77,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 73,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.7"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 72,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 70,
+    "spO2": 99
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 62,
+    "spO2": 96
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.6"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 77,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 72,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.0"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 70,
+    "spO2": 104
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.6"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 68,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 63,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 65,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 63,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.6"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 66,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.8"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 76,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 60,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 62,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 76,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 64,
+    "spO2": 96
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 72,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 61,
+    "spO2": 104
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 65,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.8"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 67,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 73,
+    "spO2": 97
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.8"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 74,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 61,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.7"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 61,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 63,
+    "spO2": 99
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.7"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 70,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 62,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 73,
+    "spO2": 104
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.0"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 67,
+    "spO2": 97
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 63,
+    "spO2": 97
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 74,
+    "spO2": 96
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.7"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 61,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 74,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.6"
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 64,
+    "spO2": 102
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 64,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 68,
+    "spO2": 97
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.7"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 77,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 66,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.7"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 80,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.1"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 63,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.0"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 68,
+    "spO2": 103
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 71,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.7"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 60,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 77,
+    "spO2": 97
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 63,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 80,
+    "spO2": 96
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 62,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.7"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 64,
+    "spO2": 96
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 71,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.8"
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.0"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 67,
+    "spO2": 95
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 69,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.0"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 77,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 79,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.0"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 61,
+    "spO2": 105
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 72,
+    "spO2": 104
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 62,
+    "spO2": 99
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 68,
+    "spO2": 96
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 62,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 77,
+    "spO2": 99
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.5"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 60,
+    "spO2": 102
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 73,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.0"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 66,
+    "spO2": 104
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.0"
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 73,
+    "spO2": 99
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 66,
+    "spO2": 99
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.4"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 73,
+    "spO2": 103
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 69,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.1"
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 72,
+    "spO2": 104
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 72,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.8"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 72,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 60,
+    "spO2": 104
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 60,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 69,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 68,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 73,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 77,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.7"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 60,
+    "spO2": 104
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.4"
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 72,
+    "spO2": 101
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 65,
+    "spO2": 104
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.0"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.7"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 60,
+    "spO2": 102
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 72,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.5"
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 73,
+    "spO2": 103
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 71,
+    "spO2": 99
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 80,
+    "spO2": 104
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 76,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 74,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.0"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 76,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 80,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.6"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 64,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 63,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 72,
+    "spO2": 104
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.4"
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 78,
+    "spO2": 102
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 80,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.7"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 76,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 60,
+    "spO2": 97
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 67,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 71,
+    "spO2": 104
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.7"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 74,
+    "spO2": 104
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 69,
+    "spO2": 99
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.0"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.0"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 79,
+    "spO2": 100
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 79,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 79,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 65,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 78,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 62,
+    "spO2": 96
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 63,
+    "spO2": 97
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 65,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 75,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.7"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 73,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 60,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 78,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.8"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 65,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.8"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 68,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.2"
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.0"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 68,
+    "spO2": 102
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 75,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.3"
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 78,
+    "spO2": 101
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 67,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 70,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 68,
+    "spO2": 97
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 60,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 75,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 69,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 69,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.7"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 70,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.8"
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 61,
+    "spO2": 99
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 77,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.2"
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 77,
+    "spO2": 102
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 65,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 71,
+    "spO2": 96
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.7"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 61,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.0"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 67,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.5"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 73,
+    "spO2": 104
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 68,
+    "spO2": 96
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 75,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.6"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 67,
+    "spO2": 96
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 65,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.0"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 65,
+    "spO2": 104
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.0"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.6"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 61,
+    "spO2": 104
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 79,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.7"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 74,
+    "spO2": 99
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.8"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 64,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 79,
+    "spO2": 96
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 76,
+    "spO2": 96
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 62,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.3"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 71,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 61,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 62,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 68,
+    "spO2": 99
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 79,
+    "spO2": 105
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 61,
+    "spO2": 99
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.0"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 74,
+    "spO2": 97
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 78,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.8"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 65,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 72,
+    "spO2": 99
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 69,
+    "spO2": 104
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 60,
+    "spO2": 104
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 68,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 72,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 77,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.7"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 74,
+    "spO2": 97
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.0"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 65,
+    "spO2": 98
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 60,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 73,
+    "spO2": 103
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 75,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 76,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.8"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 73,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.0"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 77,
+    "spO2": 99
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.6"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 74,
+    "spO2": 104
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.1"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.7"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 60,
+    "spO2": 97
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 72,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 61,
+    "spO2": 97
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 72,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 67,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.1"
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 69,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.6"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 79,
+    "spO2": 104
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 69,
+    "spO2": 104
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 69,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.2"
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 77,
+    "spO2": 103
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 61,
+    "spO2": 97
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 67,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 69,
+    "spO2": 97
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 64,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 70,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.6"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 76,
+    "spO2": 99
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.0"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 77,
+    "spO2": 102
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 71,
+    "spO2": 104
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 67,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 68,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 71,
+    "spO2": 97
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.6"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 78,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 77,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 77,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.1"
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.0"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 66,
+    "spO2": 102
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 67,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.8"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 76,
+    "spO2": 104
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.6"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 62,
+    "spO2": 97
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.3"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 71,
+    "spO2": 105
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 67,
+    "spO2": 104
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 60,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 60,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.6"
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.0"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 74,
+    "spO2": 96
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 71,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.0"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 63,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 79,
+    "spO2": 99
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 67,
+    "spO2": 97
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.0"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 75,
+    "spO2": 99
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.2"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 62,
+    "spO2": 99
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 63,
+    "spO2": 97
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.0"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 75,
+    "spO2": 97
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 76,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.6"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 80,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 66,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 63,
+    "spO2": 97
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.2"
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 66,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 74,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 72,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.7"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 77,
+    "spO2": 97
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 72,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 76,
+    "spO2": 103
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 66,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 70,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 79,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.0"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 71,
+    "spO2": 99
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.8"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 80,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 63,
+    "spO2": 103
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 65,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.7"
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.0"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 79,
+    "spO2": 101
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 69,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.6"
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 71,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.6"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 62,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 67,
+    "spO2": 100
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 63,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 67,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 62,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 69,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 78,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 77,
+    "spO2": 97
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 78,
+    "spO2": 99
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 65,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 67,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.1"
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 61,
+    "spO2": 96
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 72,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 71,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 63,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 63,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 66,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 64,
+    "spO2": 104
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 75,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 60,
+    "spO2": 96
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 67,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 67,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 62,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 77,
+    "spO2": 104
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 65,
+    "spO2": 99
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 78,
+    "spO2": 97
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 72,
+    "spO2": 96
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.6"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 64,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.0"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 79,
+    "spO2": 104
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.0"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 72,
+    "spO2": 97
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 61,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.6"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 68,
+    "spO2": 97
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.6"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.0"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 78,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 72,
+    "spO2": 101
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 77,
+    "spO2": 99
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 78,
+    "spO2": 97
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.8"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 67,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.2"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.6"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 80,
+    "spO2": 105
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 71,
+    "spO2": 97
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.6"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 71,
+    "spO2": 96
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 71,
+    "spO2": 99
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.4"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 74,
+    "spO2": 98
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 69,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 61,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 68,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.3"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 64,
+    "spO2": 102
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 70,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 74,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.6"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 64,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.2"
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 73,
+    "spO2": 96
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 64,
+    "spO2": 99
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.6"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 60,
+    "spO2": 104
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 74,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 68,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.8"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.7"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 80,
+    "spO2": 97
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 78,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.2"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 76,
+    "spO2": 99
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 78,
+    "spO2": 97
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.1"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 60,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 61,
+    "spO2": 104
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 69,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.7"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 77,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 67,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.0"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 64,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.7"
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 61,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 68,
+    "spO2": 98
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 67,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.7"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 77,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 77,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.8"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 72,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 68,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 71,
+    "spO2": 97
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.5"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 65,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 70,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.7"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 64,
+    "spO2": 104
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 79,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.1"
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 65,
+    "spO2": 100
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 72,
+    "spO2": 99
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 80,
+    "spO2": 96
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.1"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.7"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 71,
+    "spO2": 99
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 65,
+    "spO2": 101
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 76,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 78,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.4"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 73,
+    "spO2": 100
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 64,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.4"
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 69,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 74,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 69,
+    "spO2": 104
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 72,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.7"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 71,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.7"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 68,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 70,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 69,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 78,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 60,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.3"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 77,
+    "spO2": 100
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 77,
+    "spO2": 96
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 71,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 74,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 71,
+    "spO2": 96
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 60,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.8"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 70,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.8"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 66,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 62,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 67,
+    "spO2": 96
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.4"
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 70,
+    "spO2": 102
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 71,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.8"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 80,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 77,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.6"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 63,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 63,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 60,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 80,
+    "spO2": 99
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 65,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.7"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 69,
+    "spO2": 96
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 64,
+    "spO2": 97
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.7"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 62,
+    "spO2": 97
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 65,
+    "spO2": 102
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 63,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.8"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 79,
+    "spO2": 99
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 76,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 76,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 80,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.8"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 70,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 70,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 76,
+    "spO2": 97
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 80,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.7"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 62,
+    "spO2": 102
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 80,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 65,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 78,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.8"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 73,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 69,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.0"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 78,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 70,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 78,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.8"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 62,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.6"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.8"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 70,
+    "spO2": 101
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 61,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 79,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.2"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 65,
+    "spO2": 100
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 67,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.4"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 71,
+    "spO2": 99
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 75,
+    "spO2": 96
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 78,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 60,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.0"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 74,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.5"
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.0"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 76,
+    "spO2": 101
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 69,
+    "spO2": 104
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.3"
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 61,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 74,
+    "spO2": 102
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 70,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 73,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 60,
+    "spO2": 97
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.0"
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 76,
+    "spO2": 99
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 62,
+    "spO2": 99
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 78,
+    "spO2": 97
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.7"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 77,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 67,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 79,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 72,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.7"
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 65,
+    "spO2": 96
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 70,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.6"
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 64,
+    "spO2": 99
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 66,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.7"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 72,
+    "spO2": 97
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 70,
+    "spO2": 102
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.5"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 72,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 74,
+    "spO2": 97
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 74,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.1"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 76,
+    "spO2": 101
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 61,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 79,
+    "spO2": 105
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 74,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 65,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.2"
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 80,
+    "spO2": 100
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 80,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 79,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.5"
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.0"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 72,
+    "spO2": 101
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 66,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 79,
+    "spO2": 97
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.3"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 64,
+    "spO2": 99
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 72,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 64,
+    "spO2": 99
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 60,
+    "spO2": 104
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 80,
+    "spO2": 99
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 63,
+    "spO2": 104
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 78,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.6"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 66,
+    "spO2": 95
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 63,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.3"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 73,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.1"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 71,
+    "spO2": 96
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.7"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 66,
+    "spO2": 101
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.1"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 80,
+    "spO2": 104
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 60,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.8"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 76,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 76,
+    "spO2": 100
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 79,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 74,
+    "spO2": 104
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.1"
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.2"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 69,
+    "spO2": 99
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 63,
+    "spO2": 103
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 60,
+    "spO2": 105
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.5"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 79,
+    "spO2": 98
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.9"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 67,
+    "spO2": 100
+  },
+  {
+    "device": "temperature",
+    "temperature": "37.4"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 76,
+    "spO2": 96
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.5"
+  },
+  {
+    "device": "temperature",
+    "temperature": "36.8"
+  },
+  {
+    "device": "heart_rate",
+    "heartRate": 70,
+    "spO2": 101
+  }
+]

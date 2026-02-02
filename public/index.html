@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Secure Health Lock</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <style>
+    /* Reset and base styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Arial', sans-serif;
+      background: #ffffff;
+      color: #000000;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      transition: all 0.5s ease;
+    }
+    /* Title Page Styles */
+    .title-page {
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .title-page h1 {
+      font-size: 3rem;
+      margin-bottom: 20px;
+    }
+    .title-page p {
+      font-size: 1.2rem;
+      margin-bottom: 30px;
+      max-width: 500px;
+    }
+    /* Main Page Styles */
+    .main-page {
+      display: none;
+      width: 100%;
+      max-width: 1200px;
+      flex-direction: row;
+    }
+    .main-content {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 20px;
+    }
+    .sidebar {
+      width: 300px;
+      padding: 20px;
+      background: #f9f9f9;
+      border-radius: 8px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      margin-left: 20px;
+    }
+    .status {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+    .status-item {
+      display: flex;
+      align-items: center;
+      font-size: 1rem;
+    }
+    .status-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      margin-right: 8px;
+    }
+    .connected { background: #4CAF50; }
+    .disconnected { background: #f44336; }
+    .summary {
+      display: flex;
+      gap: 20px;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+    }
+    .card {
+      background: #f9f9f9;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      padding: 15px;
+      width: 200px;
+      text-align: center;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+    .card h3 {
+      font-size: 1.2rem;
+      margin-bottom: 5px;
+    }
+    .card p {
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: #ADD8E6;
+    }
+    button {
+      background: #ADD8E6;
+      color: #000000;
+      border: none;
+      padding: 15px 30px;
+      font-size: 1.2rem;
+      border-radius: 25px;
+      cursor: pointer;
+      transition: background 0.3s, transform 0.2s;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+    button:hover {
+      background: #87CEEB;
+      transform: translateY(-2px);
+    }
+    .chart-container {
+      width: 100%;
+      max-width: 500px;
+      background: #f9f9f9;
+      border-radius: 8px;
+      padding: 15px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      margin-bottom: 20px;
+    }
+    .data-log {
+      max-height: 400px;
+      overflow-y: auto;
+    }
+    .data-item {
+      background: #ffffff;
+      margin: 10px 0;
+      padding: 10px;
+      border-radius: 5px;
+      border-left: 5px solid #ADD8E6;
+    }
+    .alert {
+      border-left-color: #f44336;
+      background: #ffebee;
+    }
+    /* Modal Styles */
+    .modal {
+      display: none;
+      position: fixed;
+      z-index: 1;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0,0,0,0.4);
+      justify-content: center;
+      align-items: center;
+    }
+    .modal-content {
+      background: #ffffff;
+      border-radius: 8px;
+      padding: 20px;
+      width: 90%;
+      max-width: 500px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      text-align: center;
+    }
+    .modal-content h3 {
+      margin-bottom: 15px;
+    }
+    .modal-content p {
+      margin: 10px 0;
+      text-align: left;
+    }
+    .close-btn {
+      margin-top: 20px;
+      background: #f44336;
+      color: white;
+    }
+    .close-btn:hover {
+      background: #d32f2f;
+    }
+    footer {
+      text-align: center;
+      margin-top: 20px;
+      font-size: 0.9rem;
+      color: #666;
+    }
+    /* Responsive */
+    @media (max-width: 768px) {
+      .main-page {
+        flex-direction: column;
+      }
+      .sidebar {
+        width: 100%;
+        margin-left: 0;
+        margin-top: 20px;
+      }
+      .summary { justify-content: center; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Title Page -->
+  <div id="titlePage" class="title-page">
+    <h1>Secure Health Lock RPM</h1>
+    <p>Welcome to your personal Remote Patient Monitoring system. Monitor heart rate, temperature, and more in real-time for secure health tracking.</p>
+    <button id="startBtn">Start Monitoring</button>
+  </div>
+
+  <!-- Main Page -->
+  <div id="mainPage" class="main-page">
+    <div class="main-content">
+      <div class="summary">
+        <div class="card">
+          <h3>Heart Rate</h3>
+          <p id="latestHeartRate">-- BPM</p>
+        </div>
+        <div class="card">
+          <h3>Temperature</h3>
+          <p id="latestTemp">-- °C</p>
+        </div>
+      </div>
+      <button id="connectBtn">Connect to Sensors</button>
+      <button id="helpBtn" style="margin-top: 10px; padding: 10px 20px; font-size: 1rem;">How to Use</button>
+      <div class="chart-container">
+        <canvas id="heartRateChart"></canvas>
+      </div>
+    </div>
+    <div class="sidebar">
+      <h3>Sensor Status</h3>
+      <div class="status">
+        <div class="status-item">
+          <div class="status-dot disconnected" id="heartStatus"></div>
+          Heart Rate Sensor
+        </div>
+        <div class="status-item">
+          <div class="status-dot disconnected" id="tempStatus"></div>
+          Temperature Sensor
+        </div>
+      </div>
+      <h3>Data Log</h3>
+      <div id="data" class="data-log"></div>
+    </div>
+  </div>
+
+  <!-- Modal for How to Use -->
+  <div id="helpModal" class="modal">
+    <div class="modal-content">
+      <h3>How to Use Secure Health Lock</h3>
+      <p>1. Click "Connect to Sensors" and allow Bluetooth access in your browser.</p>
+      <p>2. Select your ESP32 devices (HeartRateSensor for finger and TempSensor for wrist).</p>
+      <p>3. Wear the sensors: Finger ring for heart rate, wrist band for temperature.</p>
+      <p>4. Monitor data in real-time. Alerts appear for abnormal readings (e.g., heart rate outside 60-100 BPM).</p>
+      <p>5. Data is stored securely through blockchain for tamper-proof health records.</p>
+      <button class="close-btn" id="closeModal">Close</button>
+    </div>
+  </div>
+
+  <footer>
+    <p>Powered by Secure Health Lock | Prototype for Remote Patient Monitoring</p>
+  </footer>
+
+  <script>
+  let heartRateData = [];
+  let chart;
+
+  // Auto-start on page load
+  window.addEventListener('load', () => {
+    // Initialize chart
+    const ctx = document.getElementById('heartRateChart').getContext('2d');
+    chart = new Chart(ctx, {
+      type: 'line',
+      data: {
+        labels: [],
+        datasets: [{
+          label: 'Heart Rate (BPM)',
+          data: heartRateData,
+          borderColor: '#ADD8E6',
+          backgroundColor: 'rgba(173, 216, 230, 0.2)',
+          fill: true
+        }]
+      },
+      options: {
+        responsive: true,
+        scales: {
+          y: { beginAtZero: false, min: 50, max: 120 }
+        }
+      }
+    });
+
+    // Auto-simulate and send data every 5 seconds
+    setInterval(() => {
+      const heartRate = Math.floor(Math.random() * 21) + 60;  // Simulated BPM 60-80
+      const temperature = (36.0 + Math.random() * 1.5).toFixed(1);  // Simulated Temp 36.0-37.5
+      const spO2 = Math.floor(Math.random() * 11) + 95;  // Simulated SpO2 95-105
+
+      // Update UI
+      document.getElementById('latestHeartRate').textContent = `${heartRate} BPM`;
+      document.getElementById('latestTemp').textContent = `${temperature}°C`;
+      document.getElementById('heartStatus').className = 'status-dot connected';
+      document.getElementById('tempStatus').className = 'status-dot connected';
+
+      // Add to chart
+      heartRateData.push(heartRate);
+      chart.data.labels.push(new Date().toLocaleTimeString());
+      if (heartRateData.length > 20) {
+        heartRateData.shift();
+        chart.data.labels.shift();
+      }
+      chart.update();
+
+      // Add to data log
+      const isAbnormalHR = heartRate < 60 || heartRate > 100;
+      const isAbnormalTemp = temperature < 36 || temperature > 38;
+      const classNameHR = isAbnormalHR ? 'data-item alert' : 'data-item';
+      const classNameTemp = isAbnormalTemp ? 'data-item alert' : 'data-item';
+      document.getElementById('data').innerHTML += `<div class="${classNameHR}"><p>Heart Rate: ${heartRate} BPM, SpO2: ${spO2}%</p></div>`;
+      document.getElementById('data').innerHTML += `<div class="${classNameTemp}"><p>Temperature: ${temperature}°C</p></div>`;
+
+      // Auto-send to server
+      sendToServer({ device: 'heart_rate', heartRate: heartRate, spO2: spO2 });
+      sendToServer({ device: 'temperature', temperature: temperature });
+    }, 5000);  // Every 5 seconds
+  });
+
+  // Page switching
+  document.getElementById('startBtn').addEventListener('click', () => {
+    document.getElementById('titlePage').style.display = 'none';
+    document.getElementById('mainPage').style.display = 'flex';
+  });
+
+  // Modal controls
+  document.getElementById('helpBtn').addEventListener('click', () => {
+    document.getElementById('helpModal').style.display = 'flex';
+  });
+  document.getElementById('closeModal').addEventListener('click', () => {
+    document.getElementById('helpModal').style.display = 'none';
+  });
+  window.addEventListener('click', (event) => {
+    if (event.target === document.getElementById('helpModal')) {
+      document.getElementById('helpModal').style.display = 'none';
+    }
+  });
+
+  function sendToServer(data) {
+    fetch('/data', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(data)
+    }).catch(console.error);
+  }
+</script>
+</body>
+</html>
